@@ -1,9 +1,11 @@
 """Pick up the pen tool and draw a G-code file from the experiment directory.
 
-    draw_deck                              # finds the pen slot itself
-    draw_deck --tool 1                     # override when the machine is ambiguous
-    draw_deck --gcode mark_slots.gcode
-    draw_deck --env .env.mock
+    pen_maag_draw                           # finds the pen slot itself
+    pen_maag_draw --tool 1                  # override when the machine is ambiguous
+    pen_maag_draw --gcode mark_slots.gcode
+    pen_maag_draw --env .env.mock --tool 0   # explicit slot for mock mode
+
+See README.md for export selection, environment setup, and hardware safety checks.
 """
 
 import argparse
